@@ -1,0 +1,8 @@
+2026-11-26 20:19:50,695 - main - INFO - Initializing RabbitMQ connection...
+2026-11-26 20:19:50,716 - main - INFO - RabbitMQ Channel established successfully
+2026-11-26 20:19:50,717 - main - INFO - Queue 'uploaded_file' declared successfully with durable = True
+2026-11-26 20:19:50,718 - main - INFO - Application lifespan startup complete. Yielding control...
+2026-11-26 20:19:50,723 - watchfiles.main - INFO - 1 change detected
+2026-11-26 20:20:57,540 - app.services.ftp_services - INFO - file sent to filezilla
+2026-11-26 20:20:57,546 - app.messaging.messanger - INFO - sending to the RabbitMQ Queue
+2026-11-26 20:20:57,546 - __name__ - INFO - sending the channel and info data to rabbitmq

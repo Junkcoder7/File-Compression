@@ -1,0 +1,42 @@
+2026-11-27 15:25:52,465 - main - INFO - Initializing RabbitMQ connection...
+2026-11-27 15:25:52,486 - main - INFO - RabbitMQ Channel established successfully
+2026-11-27 15:25:52,494 - main - INFO - Queue 'uploaded_file' declared successfully with durable = True
+2026-11-27 15:25:52,495 - main - INFO - Application lifespan startup complete. Yielding control...
+2026-11-27 15:26:18,846 - app.services.ftp_services - INFO - file sent to filezilla
+2026-11-27 15:26:18,852 - app.messaging.messanger - INFO - sending to the RabbitMQ Queue
+2026-11-27 15:26:18,852 - __name__ - INFO - sending the channel and info data to rabbitmq
+2026-11-27 15:41:17,638 - app.services.ftp_services - INFO - file sent to filezilla
+2026-11-27 15:41:17,648 - app.messaging.messanger - INFO - sending to the RabbitMQ Queue
+2026-11-27 15:41:17,649 - __name__ - INFO - sending the channel and info data to rabbitmq
+2026-11-27 15:43:35,482 - app.services.ftp_services - INFO - file sent to filezilla
+2026-11-27 15:43:35,490 - app.messaging.messanger - INFO - sending to the RabbitMQ Queue
+2026-11-27 15:43:35,491 - __name__ - INFO - sending the channel and info data to rabbitmq
+2026-11-27 15:45:13,358 - app.services.ftp_services - INFO - file sent to filezilla
+2026-11-27 15:45:13,370 - app.messaging.messanger - INFO - sending to the RabbitMQ Queue
+2026-11-27 15:45:13,371 - __name__ - INFO - sending the channel and info data to rabbitmq
+2026-11-27 15:48:05,448 - app.services.ftp_services - INFO - file sent to filezilla
+2026-11-27 15:48:05,459 - app.messaging.messanger - INFO - sending to the RabbitMQ Queue
+2026-11-27 15:48:05,460 - __name__ - INFO - sending the channel and info data to rabbitmq
+2026-11-27 16:01:53,277 - app.services.ftp_services - INFO - file sent to filezilla
+2026-11-27 16:01:53,286 - app.messaging.messanger - INFO - sending to the RabbitMQ Queue
+2026-11-27 16:01:53,287 - __name__ - INFO - sending the channel and info data to rabbitmq
+2026-11-27 16:03:48,962 - app.services.ftp_services - INFO - file sent to filezilla
+2026-11-27 16:03:48,971 - app.messaging.messanger - INFO - sending to the RabbitMQ Queue
+2026-11-27 16:03:48,972 - __name__ - INFO - sending the channel and info data to rabbitmq
+2026-11-27 16:13:23,531 - app.services.ftp_services - INFO - file sent to filezilla
+2026-11-27 16:13:23,545 - app.messaging.messanger - INFO - sending to the RabbitMQ Queue
+2026-11-27 16:13:23,546 - __name__ - INFO - sending the channel and info data to rabbitmq
+2026-11-27 16:20:13,198 - app.services.ftp_services - INFO - file sent to filezilla
+2026-11-27 16:20:13,208 - app.messaging.messanger - INFO - sending to the RabbitMQ Queue
+2026-11-27 16:20:13,209 - __name__ - INFO - sending the channel and info data to rabbitmq
+2026-11-27 16:22:47,324 - app.services.ftp_services - INFO - file sent to filezilla
+2026-11-27 16:22:47,339 - app.messaging.messanger - INFO - sending to the RabbitMQ Queue
+2026-11-27 16:22:47,339 - __name__ - INFO - sending the channel and info data to rabbitmq
+2026-11-27 16:30:07,151 - app.services.ftp_services - INFO - file sent to filezilla
+2026-11-27 16:30:07,158 - app.messaging.messanger - INFO - sending to the RabbitMQ Queue
+2026-11-27 16:30:07,158 - __name__ - INFO - sending the channel and info data to rabbitmq
+2026-11-27 16:34:17,983 - app.services.ftp_services - INFO - file sent to filezilla
+2026-11-27 16:34:17,990 - app.messaging.messanger - INFO - sending to the RabbitMQ Queue
+2026-11-27 16:34:17,990 - __name__ - INFO - sending the channel and info data to rabbitmq
+2026-11-27 16:36:13,102 - __name__ - INFO - RabbitMQ connection closed
+2026-11-27 16:36:13,102 - main - INFO - Application lifespan shutting down. Cleaning up RabbitMQ resources
